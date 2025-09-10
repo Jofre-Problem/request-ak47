@@ -1,0 +1,22 @@
+"UnlitGeneric"
+{
+    "$basetexture" "models/v_models/weapons/rifle/eyes"
+    "$basetexturealpha" "models/v_models/weapons/rifle/aeyes"  
+    
+
+    "$translucent" 1              
+    "$alphatest" 0              
+    "$alpha" 1                    
+    
+
+    "$additive" 0               
+    "$alphablend" 1               
+    
+
+    "$ignorez" 0             
+    "$nocull" 0                  
+    
+
+    "$selfillum" 1                
+    "$noclamp" 1                  
+}
